@@ -1,0 +1,28 @@
+# Groupe 4 : Narrativium
+
+**Membres du groupe:**
+* David Jaton
+* Elisa Goloviatinski
+* Sébastien Mendes 
+* Eddy Naddeo
+
+## Analyse (à intégrer dans le rapport final)
+
+* [Cahier des charges]()
+* [Spécifications détaillées]()
+* [Planning Gantt]()
+
+## Conception (à intégrer dans le rapport final)
+
+* [Maquettes / Mockups]()
+* [Schéma de classes]() *Si pertinent*
+* [Diagramme de séquences]() *Si pertinent*
+
+## Délivrables
+
+* [Slides]()
+* [Vidéo de démonstration]()
+* [Exécutable final]()
+* [Rapport final en PDF]()
+* [Manuel utilisateur]()
+* [Manuel développeur]()
