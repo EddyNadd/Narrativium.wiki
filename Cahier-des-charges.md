@@ -17,11 +17,11 @@ Notre projet utilisera un système de nœuds pour relier les points d'histoire e
 Une autre inspiration serait le site web Interactive CYOA Creator permettant de créer ses propres livres dont on est le héros.
 ![CYOA](uploads/ac50c83243d4ee725a70b9856da3b44f/CYOA.png)
 
-Les auteurs auront le choix entre plusieurs nœuds pour construire leurs histoires. Il sera ensuite possible de les « jouer » sur l'application. Chaque auteur pourra sauvegarder ses histoires et les partager.
+Les auteurs auront le choix entre plusieurs nœuds pour construire leurs histoires. Il sera ensuite possible de les « jouer » sur l'application. Chaque auteur pourra sauvegarder ses histoires et les partager et de les jouer. 
 
 ## Aspect technique
 Pour le développement, le framework C++ QT sera utilisé. 
-L'API d'OpenAI pour la partie IA de l'application.
+Une API encore à définir pour la partie IA de l'application.
 
 ## Objectifs principaux
 - Écriture d'histoires dont on est le héros.
