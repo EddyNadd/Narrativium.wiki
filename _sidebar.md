@@ -1,5 +1,3 @@
-[Home](Home)
-
-[Cahier des charges](Cahier-des-charges)
-
+[Home](Home)</br>
+[Cahier des charges](Cahier-des-charges)</br>
 [Spécifications détaillées](Spécifications-détaillées)
