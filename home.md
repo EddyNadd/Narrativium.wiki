@@ -9,13 +9,13 @@
 ## Analyse (à intégrer dans le rapport final)
 
 * [Cahier des charges](cahier-des-charges)
-* [Spécifications détaillées]()
+* [Spécifications détaillées](Spécifications-détaillées)
 * [Planning Gantt]()
 
 ## Conception (à intégrer dans le rapport final)
 
 * [Maquettes / Mockups]()
-* [Schéma de classes]() *Si pertinent*
+* [Schéma de classes](UML) *Si pertinent*
 * [Diagramme de séquences]() *Si pertinent*
 
 ## Délivrables
