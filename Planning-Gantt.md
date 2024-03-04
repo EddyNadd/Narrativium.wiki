@@ -1,1 +1,1 @@
-![Gantt](uploads/b231efd0fa2d6f6058259da41c50f138/Gantt.png)
+![Gantt](https://gitlab-etu.ing.he-arc.ch/isc/2023-24/niveau-2/2282.1-projet-p2-sp-il/groupe-4-narrativium/-/raw/main/doc/Gantt.png?ref_type=heads)
