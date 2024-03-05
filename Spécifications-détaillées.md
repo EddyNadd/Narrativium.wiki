@@ -15,6 +15,7 @@ Nous allons développer notre application en utilisant le framework C++ Qt, qui 
 
   ![editor](uploads/9be64df9f76259e4fc5aee72c16c5ba0/mq03.jpg){width=25% height=25%}
 * Interface graphique intuitive sur un modèle de nœuds, plusieurs types à choix:
+  * Nœuds de départ: unique lien sortant (tous les autres types de nœuds peuvent avoir plusieurs liens en entrée).
   * Nœuds narratifs: texte et lien sur un seul autre nœud.
 
     ![narra](uploads/8741f7887fb40bc075f7442c6417e104/mq04.jpg){width=25% height=25%}
