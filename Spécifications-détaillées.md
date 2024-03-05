@@ -6,8 +6,6 @@ Nous allons développer notre application en utilisant le framework C++ Qt, qui 
 
   ![ui](uploads/08ac5b3438ed8c48f82b579b852315be/mq01.jpg){width=25% height=25%}
 
-#### Objectifs principaux:
-
 * Création d'une page titre pour l'histoire.
 
   ![title](uploads/c9784f6c53940cb8ac54f9df012095c8/mq02.jpg){width=25% height=25%}
@@ -28,8 +26,6 @@ Nous allons développer notre application en utilisant le framework C++ Qt, qui 
 
   ![open](uploads/c742bf1fd5f23531cad3e593efc50c98/mq08.jpg){width=25% height=25%}
 
-#### Objectifs secondaires:
-
 * Possibilité d'ajouter des images dans les nœuds (de tout types).
 * Autres types de nœuds:
   * Nœuds narratifs conditionnels: texte et liens sur plusieurs nœuds en spécifiant les   conditions à remplir.
@@ -43,8 +39,6 @@ Nous allons développer notre application en utilisant le framework C++ Qt, qui 
 
 ### Lecture d'histoires dont on est le héros
 
-#### Objectifs principaux:
-
 * Chargement d'histoire en désérialisant un fichier.
 
   ![load](uploads/551e69981f5510191c793c1b3699952f/mq09.jpg){width=25% height=25%}
@@ -52,7 +46,5 @@ Nous allons développer notre application en utilisant le framework C++ Qt, qui 
   * Présentation du texte avec différents boutton (simplement "continuer" dans le cas d'un nœud narratif). Chaque affichage correspondrait à un nœud dans l'histoire.
 
     ![play](uploads/cb8a6d8358445394d603aff31a3bbf96/mq10.jpg){width=25% height=25%}
-
-#### Objectifs secondaires:
 
 * Notifications lors de la fin des minuteurs.
