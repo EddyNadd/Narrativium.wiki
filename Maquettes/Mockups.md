@@ -1,5 +1,5 @@
 ###Maquette 
-[](https://shorturl.at/akCXY)
+[Maquette](https://shorturl.at/akCXY)
 
 ###Prototype
-[](https://shorturl.at/djH15)
+[Prototype](https://shorturl.at/djH15)
