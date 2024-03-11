@@ -1,0 +1,1 @@
+![class-uml.svg](uploads/878bb4b8f53a5db569f4f79064f86ade/class-uml.svg)
