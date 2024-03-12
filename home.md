@@ -15,8 +15,8 @@
 ## Conception (à intégrer dans le rapport final)
 
 * [Maquettes / Mockups](https://gitlab-etu.ing.he-arc.ch/isc/2023-24/niveau-2/2282.1-projet-p2-sp-il/groupe-4-narrativium/-/wikis/Maquettes/Mockups)
-* [Schéma de classes](UML) *Si pertinent*
-* [Diagramme de séquences]() *Si pertinent*
+* [Schéma de classes](UML)
+* [Diagramme de séquences](diagramme-sequence)
 
 ## Délivrables
 
