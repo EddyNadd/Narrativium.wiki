@@ -1,0 +1,28 @@
+@startuml use_case
+left to right direction
+
+Actor User
+
+rectangle "Main menu" {
+    User --> (New story)
+    User --> (Edit story)
+    User --> (Read story)
+}
+rectangle Editor {
+    (Edit title) <--> (Nodes editing)
+
+    rectangle "Node editing" {
+        (New story) --> (Edit title)
+        (Edit story) --> (Nodes editing)
+        (Nodes editing) --> (add node)
+        (Nodes editing) --> (edit node)
+        (Nodes editing) --> (delete node)
+        (Nodes editing) --> (link node)
+    }
+}
+rectangle Reader {
+    (Nodes editing) <--> (Preview)
+    (Read story) --> (Reader)
+}
+
+@enduml
