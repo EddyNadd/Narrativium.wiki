@@ -1,1 +1,1 @@
-![class-uml](uploads/79e89513305a72bf0f2ba3ffe58e9fbd/class-uml_v2.svg)
+![class-uml](uploads/868167df17f2f5647c71f056291f8753/class-uml_v3.svg)
