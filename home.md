@@ -22,7 +22,7 @@
 ## Délivrables
 
 * [Slides]()
-* [Vidéo de démonstration]()
+* [Vidéo de démonstration](https://youtu.be/mhDiPT4-raA)
 * [Exécutable final]()
 * [Rapport final en PDF]()
 * [Manuel utilisateur]()
