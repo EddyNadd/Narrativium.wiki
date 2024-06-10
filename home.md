@@ -22,7 +22,7 @@
 
 ## Délivrables
 
-* [Slides]()
+* [Slides](https://gitlab-etu.ing.he-arc.ch/isc/2023-24/niveau-2/2282.1-projet-p2-sp-il/groupe-4-narrativium/-/blob/main/doc/Narrativium.pptx?ref_type=heads)
 * [Vidéo de démonstration](https://youtu.be/mhDiPT4-raA)
 * [Exécutable final]()
 * [Rapport final en PDF](https://gitlab-etu.ing.he-arc.ch/isc/2023-24/niveau-2/2282.1-projet-p2-sp-il/groupe-4-narrativium/-/blob/main/doc/Narrativium.pdf?ref_type=heads)
