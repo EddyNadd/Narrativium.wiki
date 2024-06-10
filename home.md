@@ -24,7 +24,7 @@
 
 * [Slides](https://gitlab-etu.ing.he-arc.ch/isc/2023-24/niveau-2/2282.1-projet-p2-sp-il/groupe-4-narrativium/-/blob/main/doc/Narrativiumpptx.pdf?ref_type=heads)
 * [Vidéo de démonstration](https://youtu.be/mhDiPT4-raA)
-* [Exécutable final]()
+* [Exécutable final](https://gitlab-etu.ing.he-arc.ch/isc/2023-24/niveau-2/2282.1-projet-p2-sp-il/groupe-4-narrativium/-/releases/V1.0)
 * [Rapport final en PDF](https://gitlab-etu.ing.he-arc.ch/isc/2023-24/niveau-2/2282.1-projet-p2-sp-il/groupe-4-narrativium/-/blob/main/doc/Narrativium.pdf?ref_type=heads)
 * [Manuel utilisateur](https://gitlab-etu.ing.he-arc.ch/isc/2023-24/niveau-2/2282.1-projet-p2-sp-il/groupe-4-narrativium/-/blob/main/doc/Manuel_utilisateur.pdf?ref_type=heads)
 * [Manuel développeur](https://gitlab-etu.ing.he-arc.ch/isc/2023-24/niveau-2/2282.1-projet-p2-sp-il/groupe-4-narrativium/-/blob/main/doc/Manuel_developpeur.pdf?ref_type=heads)
